@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Housing Assistance Council — Building Homes and Communities in Rural America</title>
+  <meta name="description" content="The Housing Assistance Council is a national nonprofit supporting affordable housing throughout rural America — below-market financing, technical assistance and training, research, and policy since 1971.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- Password gate: private design preview. Password is shared with the client by email. -->
+  <div class="gate" id="gate" role="dialog" aria-modal="true" aria-labelledby="gate-heading">
+    <div class="gate-card">
+      <p class="gate-eyebrow">Connect LLC · Design preview</p>
+      <h1 id="gate-heading">HAC — redesigned homepage preview</h1>
+      <p>This is a private preview prepared for the Housing Assistance Council. Please enter the password from our email to view it.</p>
+      <form class="gate-form" id="gate-form">
+        <label class="visually-hidden" for="gate-password">Password</label>
+        <input type="password" id="gate-password" name="password" placeholder="Enter password" autocomplete="off" required>
+        <button class="button button-primary" type="submit">View preview</button>
+      </form>
+      <p class="gate-error" id="gate-error" role="alert" hidden>That password didn't match. Please check the email from Connect LLC and try again.</p>
+    </div>
+  </div>
+
+  <!-- Utility bar -->
+  <div class="utility-bar">
+    <div class="container utility-bar-inner">
+      <p class="utility-bar-text">Building homes and communities in rural America · Since 1971</p>
+      <div class="utility-bar-links">
+        <a href="tel:+12028428600">(202) 842-8600</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Housing Assistance Council — home">
+        <svg class="brand-mark" width="44" height="44" viewBox="0 0 44 44" aria-hidden="true">
+          <path d="M22 4 L40 20 H34 V40 H10 V20 H4 Z" fill="#1f3a5f"/>
+          <rect x="18" y="26" width="8" height="14" fill="#d9a441"/>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name">HAC</span>
+          <span class="brand-sub">Housing Assistance Council</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu">
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary">
+        <ul>
+          <li><a href="#lending">Lending</a></li>
+          <li><a href="#training">Training</a></li>
+          <li><a href="#research">Research</a></li>
+          <li><a href="#policy">Policy</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button class="search-button" type="button" aria-expanded="false" aria-controls="site-search" aria-label="Search this site">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <circle cx="9" cy="9" r="6.5" stroke="currentColor" stroke-width="2"/>
+            <line x1="14" y1="14" x2="18.5" y2="18.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+          <span class="search-button-label">Search</span>
+        </button>
+        <a class="button button-primary button-small" href="#lending">Find funding</a>
+      </div>
+    </div>
+
+    <!-- Site search -->
+    <div class="site-search" id="site-search" hidden>
+      <div class="container">
+        <label class="visually-hidden" for="search-input">Search HAC's programs and resources</label>
+        <input type="search" id="search-input" placeholder="Search loans, training, research, data…" autocomplete="off">
+        <div class="search-results" id="search-results" role="listbox" aria-label="Search results"></div>
+        <p class="search-hint">Try “loans”, “training”, “research”, or “data”.</p>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero" id="top" aria-labelledby="hero-heading">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">A national nonprofit · Since 1971</p>
+          <h1 id="hero-heading">Building homes and communities in rural America.</h1>
+          <p class="lead">Rural Americans should have access to quality homes, neighborhoods, and opportunities like anyone in the United States. Since 1971, HAC has provided below-market financing, technical assistance and training, research, and policy work to make that real.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#lending">Find funding</a>
+            <a class="button button-outline" href="#research">Explore research</a>
+          </div>
+          <dl class="hero-stats">
+            <div class="hero-stat">
+              <dt>Serving rural America since</dt>
+              <dd>1971</dd>
+            </div>
+            <div class="hero-stat">
+              <dt>Years of service</dt>
+              <dd>50+</dd>
+            </div>
+            <div class="hero-stat">
+              <dt>Core programs</dt>
+              <dd>4</dd>
+            </div>
+          </dl>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <svg viewBox="0 0 520 460" role="presentation">
+            <circle cx="400" cy="100" r="58" fill="#D9A441"/>
+            <circle cx="400" cy="100" r="82" fill="#D9A441" opacity="0.18"/>
+            <path d="M0 300 Q 130 210 260 290 T 520 280 V 460 H 0 Z" fill="#7FA88F"/>
+            <path d="M0 350 Q 150 270 300 340 T 520 330 V 460 H 0 Z" fill="#2C5282"/>
+            <path d="M0 410 Q 170 350 340 405 T 520 400 V 460 H 0 Z" fill="#152A45"/>
+            <g>
+              <path d="M150 220 L230 160 L310 220 V330 H150 Z" fill="#FAF6EE"/>
+              <path d="M150 220 L230 160 L310 220 L296 232 L230 182 L164 232 Z" fill="#B7791F"/>
+              <rect x="218" y="268" width="24" height="62" fill="#1F3A5F"/>
+              <rect x="170" y="248" width="28" height="28" fill="#2C5282"/>
+              <rect x="262" y="248" width="28" height="28" fill="#2C5282"/>
+            </g>
+            <g fill="#22312B">
+              <path d="M96 236 l10 -16 10 16 z"/>
+              <rect x="104" y="236" width="4" height="22"/>
+            </g>
+            <g fill="#22312B">
+              <path d="M360 252 l8 -13 8 13 z"/>
+              <rect x="366" y="252" width="3.5" height="18"/>
+            </g>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- Audience pathways -->
+    <section class="pathways" aria-labelledby="pathways-heading">
+      <div class="container">
+        <h2 id="pathways-heading">Who are you?</h2>
+        <p class="section-intro">Choose the path that fits you — we'll take you straight to the right resources.</p>
+        <ul class="pathway-grid">
+          <li>
+            <a class="pathway-card" href="#lending">
+              <span class="pathway-icon" aria-hidden="true">⌂</span>
+              <h3>I'm a housing developer</h3>
+              <p>Loan and grant information, technical assistance, consulting — and how to apply.</p>
+              <span class="pathway-link">Find funding →</span>
+            </a>
+          </li>
+          <li>
+            <a class="pathway-card" href="#training">
+              <span class="pathway-icon" aria-hidden="true">✦</span>
+              <h3>I'm here for training</h3>
+              <p>Event listings, registration, recordings, and training materials.</p>
+              <span class="pathway-link">Training &amp; events →</span>
+            </a>
+          </li>
+          <li>
+            <a class="pathway-card" href="#research">
+              <span class="pathway-icon" aria-hidden="true">○</span>
+              <h3>I'm a researcher or policymaker</h3>
+              <p>Reports, data, policy analysis, and media contacts — plus our data sites.</p>
+              <span class="pathway-link">Research &amp; data →</span>
+            </a>
+          </li>
+          <li>
+            <a class="pathway-card" href="#contact">
+              <span class="pathway-icon" aria-hidden="true">♥</span>
+              <h3>I need housing help</h3>
+              <p>A clear explanation of what HAC does — and referrals to local resources that can help you directly.</p>
+              <span class="pathway-link">Get help →</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Mission -->
+    <section class="mission" id="about" aria-labelledby="mission-heading">
+      <div class="container mission-inner">
+        <p class="eyebrow">Our mission</p>
+        <h2 id="mission-heading">Rural Americans should have access to quality homes — like anyone in the United States.</h2>
+        <p>The Housing Assistance Council is a national nonprofit that supports affordable housing efforts throughout rural America. Since 1971, we have provided below-market financing for affordable housing and community development, technical assistance and training, research and information, and policy formulation to enable solutions for rural communities.</p>
+        <p>Our website is the main public channel for sharing research, training opportunities, funding and loan information, policy updates, and news.</p>
+      </div>
+    </section>
+
+    <!-- Four pillars -->
+    <section class="divisions" id="lending" aria-labelledby="pillars-heading">
+      <div class="container">
+        <h2 id="pillars-heading">What we do</h2>
+        <p class="section-intro">Four areas of work, one goal: affordable homes and thriving rural communities.</p>
+        <div class="division-grid">
+          <article class="division-card">
+            <p class="division-number">01</p>
+            <h3>Lending</h3>
+            <p>Vital below-market capital to rural housing developers working to develop or preserve affordable housing.</p>
+            <p class="division-note">Financing that makes rural projects possible.</p>
+          </article>
+
+          <article class="division-card">
+            <p class="division-number">02</p>
+            <h3>Training &amp; Technical Assistance</h3>
+            <p>Expertise and guidance that build the capacity of local leaders and nonprofits to help their own communities.</p>
+            <p class="division-note">Local leaders, stronger.</p>
+          </article>
+
+          <article class="division-card">
+            <p class="division-number">03</p>
+            <h3>Research &amp; Information</h3>
+            <p>The nation's leading source of information on rural housing and poverty — data and research that inform sound housing policy and strategy.</p>
+            <p class="division-note">Evidence for better policy.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Programs -->
+    <section class="programs" aria-labelledby="programs-heading">
+      <div class="container">
+        <h2 id="programs-heading">Programs &amp; resources</h2>
+        <p class="section-intro">An integrated set of services for the people building rural housing.</p>
+        <div class="program-grid">
+          <article class="program-card">
+            <h3>Lending</h3>
+            <p>Below-market financing for affordable housing and community development — loans and grants for rural developers.</p>
+          </article>
+          <article class="program-card">
+            <h3>Training &amp; Technical Assistance</h3>
+            <p>Training events, consulting, and hands-on technical assistance for local housing organizations.</p>
+            <span class="program-tag">Events &amp; registration</span>
+          </article>
+          <article class="program-card" id="research">
+            <h3>Research &amp; Information</h3>
+            <p>Reports, publications, and data on rural housing and poverty — searchable, filterable, and easy to find.</p>
+          </article>
+          <article class="program-card" id="policy">
+            <h3>Rural Policy</h3>
+            <p>Keeping rural communities informed on public policy — and educating policymakers on rural housing challenges and needs.</p>
+          </article>
+          <article class="program-card">
+            <h3>Consulting</h3>
+            <p>A central hub for HAC's consulting products, helping local organizations plan and deliver housing solutions.</p>
+          </article>
+          <article class="program-card">
+            <h3>Data Central</h3>
+            <p>Our data sites — Rural Data Central, Veterans Data Central, and Heirs Central — featured below.</p>
+            <span class="program-tag">Explore below</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Data sites -->
+    <section class="impact" aria-labelledby="data-heading">
+      <div class="container">
+        <h2 id="data-heading">Explore our data</h2>
+        <p class="section-intro">Three dedicated data sites sit alongside ruralhome.org — featured here, and linked from the new site.</p>
+        <dl class="impact-grid">
+          <div class="impact-stat">
+            <dt>Data site</dt>
+            <dd>Rural Data Central</dd>
+            <p>Data on rural housing, poverty, and communities across America.</p>
+          </div>
+          <div class="impact-stat">
+            <dt>Data site</dt>
+            <dd>Veterans Data Central</dd>
+            <p>Data on housing for rural veterans.</p>
+          </div>
+          <div class="impact-stat">
+            <dt>Data site</dt>
+            <dd>Heirs Central</dd>
+            <p>Data and resources on heirs' property in rural communities.</p>
+          </div>
+          <div class="impact-stat">
+            <dt>On ruralhome.org</dt>
+            <dd>2,500 files</dd>
+            <p>Research and resources on the site — about half are PDFs, now searchable and filterable.</p>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- Why it matters -->
+    <section class="give" id="training" aria-labelledby="why-heading">
+      <div class="container">
+        <h2 id="why-heading">Why this work matters</h2>
+        <p class="section-intro">Many rural communities have been left behind — by global economics, disinvestment, exploitation, policy mismatches, or indifference. Rural Americans are more likely to live in poverty, have lower life expectancy, reside in persistently poor regions, and live in substandard or inadequate housing.</p>
+        <div class="give-grid">
+          <article class="give-card">
+            <h3>Training</h3>
+            <p>Training events and workshops for local housing leaders — listings, registration, recordings, and materials.</p>
+          </article>
+          <article class="give-card">
+            <h3>Technical Assistance</h3>
+            <p>One-on-one guidance for organizations developing affordable housing in their communities.</p>
+          </article>
+          <article class="give-card">
+            <h3>Policy Updates</h3>
+            <p>News and analysis on the public policy issues shaping rural affordable housing.</p>
+          </article>
+          <article class="give-card">
+            <h3>Partner With Us</h3>
+            <p>Funders and partners: our mission, impact, and financials — and how to work with HAC. Contact us to start the conversation.</p>
+          </article>
+        </div>
+        <div class="give-details">
+          <p><strong>For funders and partners:</strong> HAC's mission, impact, and financials are available on request — and partnership opportunities are always open.</p>
+          <p><strong>Stay informed:</strong> Join the newsletter for research releases, training announcements, and policy updates.</p>
+          <p><a class="button button-primary" href="https://ruralhome.org/">Visit ruralhome.org</a></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact" id="contact" aria-labelledby="contact-heading">
+      <div class="container contact-inner">
+        <div class="contact-info">
+          <h2 id="contact-heading">Contact HAC</h2>
+          <p>We'd love to hear from you — whether you need funding, training, research, or want to partner with us.</p>
+          <address>
+            <p><strong>Housing Assistance Council</strong><br>
+            1828 L Street, N.W., Suite 505<br>
+            Washington, D.C. 20036</p>
+            <p>Phone: <a href="tel:+12028428600">(202) 842-8600</a><br>
+            Fax: (202) 347-3441<br>
+            Email: <a href="mailto:hac@ruralhome.org">hac@ruralhome.org</a></p>
+            <p>Website redesign RFP: <a href="mailto:lt@ruralhome.org">LT Martin, lt@ruralhome.org</a></p>
+          </address>
+        </div>
+        <form class="contact-form" id="contact-form" novalidate>
+          <h3>Send us a message</h3>
+          <div class="form-row">
+            <label for="form-name">Your name</label>
+            <input type="text" id="form-name" name="name" required autocomplete="name">
+          </div>
+          <div class="form-row">
+            <label for="form-email">Email</label>
+            <input type="email" id="form-email" name="email" required autocomplete="email">
+          </div>
+          <div class="form-row">
+            <label for="form-topic">Topic</label>
+            <select id="form-topic" name="topic">
+              <option>Lending &amp; funding</option>
+              <option>Training &amp; technical assistance</option>
+              <option>Research &amp; data</option>
+              <option>Policy</option>
+              <option>Partnership</option>
+              <option>Something else</option>
+            </select>
+          </div>
+          <div class="form-row">
+            <label for="form-message">Message</label>
+            <textarea id="form-message" name="message" rows="4" required></textarea>
+          </div>
+          <button class="button button-primary" type="submit">Send message</button>
+          <p class="form-note" id="form-note" role="status"></p>
+          <p class="form-preview-note">Preview form — connects to HAC's form platform at launch.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <p class="footer-logo">HAC</p>
+        <p>Building homes and communities in rural America.</p>
+        <p>1828 L Street, N.W., Suite 505, Washington, D.C. 20036</p>
+        <p>(202) 842-8600 · <a href="mailto:hac@ruralhome.org">hac@ruralhome.org</a></p>
+      </div>
+      <nav class="footer-nav" aria-label="Footer">
+        <ul>
+          <li><a href="#lending">Lending</a></li>
+          <li><a href="#training">Training</a></li>
+          <li><a href="#research">Research</a></li>
+          <li><a href="#policy">Policy</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a href="https://ruralhome.org/">ruralhome.org</a></li>
+        </ul>
+      </nav>
+      <p class="footer-legal">© 2026 Housing Assistance Council · <a href="https://ruralhome.org/">Privacy Policy</a></p>
+      <p class="footer-preview">Design preview prepared by Connect LLC for HAC's website redesign RFP — this is a sample homepage, not the live ruralhome.org.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
